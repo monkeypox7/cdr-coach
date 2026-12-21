@@ -1,0 +1,38 @@
+BOILER TEST DATA - Lakeside Textile Dyeing Mill, 8 TPH boiler (invented data, synthetic test document)
+Tested by Test Client Charlie and Hannah Gridley (Summit Energy Consultants). Boiler operator: Mr. Eli Boilerman.
+
+A. BASELINE COMBUSTION TEST, 14 December 2022, 6 hours at steady load, ambient 30 C
+Time   O2 (%)   Exit gas (C)
+------------------------------
+09:00     7.3        238
+10:00     7.7        242
+11:00     7.5        240
+12:00     7.4        241
+13:00     7.6        239
+14:00     7.5        240
+Mean:     7.5        240
+Fuel flow (oil meter, checked by day tank dips): 2,580 kg in 6 h = 430 kg/h
+Fuel: furnace oil, GCV 43,000 kJ/kg, ultimate analysis C 85.0 H 11.8 S 2.8 N 0.3 O 0.1 percent
+Efficiency by the indirect method: 80.2 percent. Steam from the fuel balance: 5,626 kg/h.
+
+B. STEAM METER CHECK, 15 December 2022
+Steam meter reading: 4,840 kg/h (14.0 percent below the fuel balance). Meter 2 pipe diameters downstream of a gate valve.
+Throttling calorimeter: steam 11 bar(a) throttled to 1 bar(a), throttled temperature 122.5 C -> dryness 0.970
+Feed tank level test, 30 minutes, make-up and return closed: tank 3.2 m x 1.5 m, level drop 627 mm -> 5,959 kg/h feed water -> 5,595 kg/h steam (0.5 percent from the fuel balance)
+
+C. STEAM TRAP SURVEY, 19 to 23 December 2022
+186 traps tested: 146 working, 31 failed open, 9 blocked or cold. Estimated leakage 264 kg/h.
+
+D. VERIFICATION TEST, 18 April 2023, after tuning, economizer, condensate return and trap repair
+Time   O2 (%)   Exit gas (C)
+------------------------------
+09:00     4.1        169
+10:00     3.9        171
+11:00     4.0        170
+12:00     4.0        170
+13:00     4.1        172
+14:00     3.9        168
+Mean:     4.0        170
+Efficiency by the indirect method: 85.8 percent.
+New steam meter (15 D straight run, separator): 5,250 kg/h against 5,330 kg/h from the fuel balance (1.5 percent). Dryness 0.985 (throttled temperature 137.5 C).
+Condensate return conductivity trip set point: 50 uS/cm. Event on 6 April 2023: 640 uS/cm on the line of dyeing machine 5, diverted to drain.

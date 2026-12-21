@@ -1,0 +1,3 @@
+Details for the 'details' box of the New report screen (client code SAMPLE-A):
+
+Target occupation: Mechanical Engineer. I finished my bachelor in mid 2022 and have not worked as an engineer yet, so all my projects are university projects. Project 1 (tensile test and FEA) was a team of 3. Project 2 (solar water heating) was my own individual project. Project 3 (briquette press) was a team of 4 and I was the design lead. I did the design, calculation and CAD parts myself in every project. The other team members did the machining, test operation and heater work that I mention in the reports.

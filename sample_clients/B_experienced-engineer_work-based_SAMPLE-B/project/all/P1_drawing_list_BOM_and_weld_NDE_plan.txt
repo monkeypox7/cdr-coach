@@ -1,0 +1,38 @@
+DRAWING LIST, BILL OF MATERIALS AND WELD / NDE PLAN - 5 m3 AIR RECEIVER (synthetic test document)
+Order: Seaview Bottling Works Ltd. Vessel tag AR-501. Design 1.2 MPa at 100 deg C, MAWP 1.2 MPa, hydrotest 1.56 MPa.
+Prepared by Test Client Bravo (Design Engineer), drawings by Pedro Linework, checked by Vivian Codewright. Report MSF-CR-0412 rev C.
+
+A. DRAWING LIST
+No.             Title                                        Rev  Date
+MSF-5107-01     General arrangement                          C    06 Oct 2017
+MSF-5107-02     Shell courses 1 and 2, rolling and seams     C    06 Oct 2017
+MSF-5107-03     2:1 ellipsoidal heads                        B    15 Sep 2017
+MSF-5107-04     Manway M1, neck, pad and flange              B    15 Sep 2017
+MSF-5107-05     Nozzles N1 to N4 and connections             B    15 Sep 2017
+MSF-5107-06     Legs, base plates and anchor bolts           A    04 Sep 2017
+MSF-5107-07     Weld map and NDE plan                        C    06 Oct 2017
+
+B. BILL OF MATERIALS
+Item  Description                                   Material         Qty  Mass (kg)
+1     Shell course, 1,350 x 4430 x 10 mm plate   SA-516 Gr 70     2    469 each
+2     2:1 ellipsoidal head, 10 mm, 40 mm flange        SA-516 Gr 70     2    183 each
+3     Manway neck NPS 18 pipe, OD 457.2 x 9.53 mm       SA-106 Gr B      1    -
+4     Reinforcing pad 640 OD x 10 mm, tell-tale hole    SA-516 Gr 70     1    12.4
+5     Weld neck flange NPS 18 Class 150 and blind flange   SA-105          1+1  -
+6     Nozzle neck and flange NPS 4 Class 150 (N1, N2)      SA-106 B / SA-105 2    -
+7     Connections N3 NPS 2 and N4 NPS 1, half couplings    SA-105           2    -
+8     Leg, NPS 4 schedule 40 x 800 mm with base plate       SA-106 Gr B      4    -
+9     Anchor bolts M16                                      grade 8.8        8    -
+Total mass empty about 1,409 kg (shell and heads plus 8 percent for fittings).
+
+C. WELD AND NDE PLAN
+Joint                         Process / filler          NDE
+Longitudinal seams (2 x 1350 mm)   SMAW E7018, WPS-07       spot RT (UW-52), VT 100 percent
+Girth seam (about 4.43 m)   SMAW E7018, WPS-07       spot RT, VT 100 percent
+Head to shell (2 joints)      SMAW E7018, WPS-07       spot RT, VT 100 percent
+Manway neck to shell and pad  SMAW E7018, WPS-09       MT (Section V Art. 7), VT, tell-tale air test
+Nozzles N1 to N4              SMAW E7018, WPS-09       MT, VT
+Leg attachment pads          SMAW E7018, WPS-09       MT, VT
+Welders: J. Beadman and N. Fillett, both qualified to ASME Section IX (WPQ on file). Welding supervisor: H. Arcwell.
+Longitudinal seam sequence: 6 segments of 225 mm, centre outwards, alternating sides; temporary spiders fitted until the heads are welded.
+Hydrostatic test: 1.56 MPa for 30 minutes, gauge 0 to 4 MPa, witnessed by the Authorised Inspector (Mr. Colm Stampfield).

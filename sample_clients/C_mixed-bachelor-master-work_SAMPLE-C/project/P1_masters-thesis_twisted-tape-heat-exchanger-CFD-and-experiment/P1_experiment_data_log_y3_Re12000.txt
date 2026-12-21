@@ -1,0 +1,29 @@
+EXPERIMENT DATA LOG - twisted-tape rig, Thermal Engineering Laboratory (invented data, synthetic test document)
+Operator: Test Client Charlie (Thesis II, solo). Technician present: Mr. Tobias Rigman. Rig: copper tube 19 mm ID, test length 1.5 m.
+Tape y = 3 (H = 56.4 mm, W = 18.8 mm, t = 0.8 mm aluminium). Date of run: 15 March 2022. Run 3 of 3 at this point.
+
+A. THERMOCOUPLE CHECK (ice bath 0.0 deg C and water bath 40.0 deg C against reference thermometer, 8 February 2022)
+TC-1 cold in +0.18 K | TC-2 cold out -0.27 K | TC-3 hot in +0.12 K | TC-4 hot out -0.10 K
+Wall TC-5..TC-9: +0.40, -0.30, +0.15, +0.22, -0.12 K. Corrections applied from 9 February 2022. Residual after correction: +/- 0.05 K.
+
+B. HEAT BALANCE BEFORE THE FIX (Re 12,000, 2 February 2022, annulus not insulated, no TC correction)
+Cold water: flow 0.1289 kg/s, in 28.3 C, out 40.6 C, rise 12.3 K, heat 6,626 W
+Hot water: flow 0.50 kg/s, in 80.2 C, out 76.6 C, drop 3.6 K, heat 7,551 W
+Imbalance: 12.3 percent (estimated annulus loss 337 W). Test stopped, rig insulated, thermocouples corrected.
+
+C. RUN AFTER THE FIX (Re 12,000, tape y = 3, annulus insulated with 25 mm glass wool, TC corrections applied)
+Cold water: flow 0.1289 kg/s, in 28.1 C, out 40.8 C, rise 12.7 K, heat 6,841 W
+Hot water: flow 0.50 kg/s, in 80.0 C, out 76.6 C, drop 3.4 K, heat 7,132 W
+Imbalance: 4.1 percent (estimated annulus loss 68 W).
+
+Wall thermocouples (outer surface, deg C) at z = 0.15, 0.45, 0.75, 1.05, 1.35 m: 45.5, 47.8, 50.5, 53.1, 55.5
+Copper wall correction to the inner surface: 0.30 K (heat flux x 1.5 mm / 385 W/mK).
+Heat flux at the inner wall: 6,841 W / 0.0895 m2 = 76.4 kW/m2
+Mean wall minus mean bulk temperature: 15.7 K -> h = 4,857 W/m2K -> Nu = 148.1
+(Table 5 of the thesis gives Nu = 148.1 for this point: mean of the three repeats.)
+Pressure drop 0-3 kPa transmitter: 761 Pa over 1.5 m -> friction factor 0.0926, f/f0 = 3.02
+Orifice DP at this flow: 1,810 Pa (12 mm bore, 50 mm line).
+
+D. NOTES
+Run discarded once: 22 February 2022, hot water pump air lock, outlet temperature drifting.
+Weigh-tank check of the orifice flow, 10 March 2022: 0.1281 kg/s by weighing against 0.1289 kg/s by orifice (0.6 percent).

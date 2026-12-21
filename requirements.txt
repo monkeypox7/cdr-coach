@@ -1,0 +1,7 @@
+streamlit
+google-genai
+python-docx
+pypdf
+httpx
+python-dotenv
+pytest

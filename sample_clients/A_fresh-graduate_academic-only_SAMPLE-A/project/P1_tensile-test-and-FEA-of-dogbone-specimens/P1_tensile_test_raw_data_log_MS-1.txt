@@ -1,0 +1,24 @@
+TENSILE TEST LOG - mild steel specimen MS-1 (invented data, synthetic test document)
+Date of test: 25 October 2021, Materials Testing Laboratory, 100 kN UTM, wedge grips with new serrated inserts
+Operators: Noor Samplestein (main), Test Client Alpha (second operator, data logging)
+Measured section: width 12.48 mm, thickness 3.02 mm, area 37.69 mm2, gauge length 50.0 mm
+Extensometer: clip-on, 50 mm; crosshead speed 1.5 mm/min up to yield, 10 mm/min after yield
+
+Load (kN)   Extensometer (mm)
+----------------------------------
+     0.0        0.0000
+     1.0        0.0066
+     2.0        0.0132
+     3.0        0.0198
+     4.0        0.0264
+     5.0        0.0329
+     6.0        0.0395
+     8.0        0.0527
+    10.0        0.0658
+    11.0        0.0724
+    11.5        0.0754
+
+Yield (0.2 percent offset, upper yield read from the curve): 304 MPa = 11.46 kN
+Maximum load: 443 MPa = 16.70 kN
+Fracture inside the gauge length, 11 mm from the centre mark. Final gauge length 62.4 mm (elongation 24.8 percent).
+Test 1 (trial specimen, 3 mm plate offcut) discarded: slip in grips at 9 kN.

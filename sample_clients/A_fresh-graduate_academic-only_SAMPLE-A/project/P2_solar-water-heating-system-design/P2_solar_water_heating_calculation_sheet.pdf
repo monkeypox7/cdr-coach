@@ -1,0 +1,137 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 4834 >>
+stream
+BT /F2 13 Tf 50.0 782.5 Td (SOLAR WATER HEATING SYSTEM - CALCULATION SHEET \(hostel, 40) Tj ET
+BT /F2 13 Tf 50.0 764.9 Td (students\)) Tj ET
+BT /F1 9 Tf 50.0 747.8 Td (Prepared by Test Client Alpha, Renewable Energy Systems mini project, March 2022. Checked at supervisor review 2.) Tj ET
+BT /F2 11 Tf 50.0 721.9 Td (A. Demand) Tj ET
+BT /F2 9 Tf 50.0 706.8 Td (Table 1: Demand) Tj ET
+0.8 w 50.0 704.8 m 545.0 704.8 l S
+BT /F2 9 Tf 53.0 694.0 Td (Item) Tj ET
+BT /F2 9 Tf 203.0 694.0 Td (Formula) Tj ET
+BT /F2 9 Tf 418.0 694.0 Td (Result) Tj ET
+0.4 w 50.0 689.1 m 545.0 689.1 l S
+BT /F1 9 Tf 53.0 678.3 Td (Volume per day) Tj ET
+BT /F1 9 Tf 203.0 678.3 Td (40 x 25) Tj ET
+BT /F1 9 Tf 418.0 678.3 Td (1000 litres) Tj ET
+0.4 w 50.0 673.4 m 545.0 673.4 l S
+BT /F1 9 Tf 53.0 662.6 Td (Energy, December) Tj ET
+BT /F1 9 Tf 203.0 662.6 Td (V x 4.186 x \(55 - 16\) / 3600) Tj ET
+BT /F1 9 Tf 418.0 662.6 Td (45.3 kWh/day) Tj ET
+0.4 w 50.0 657.6 m 545.0 657.6 l S
+BT /F1 9 Tf 53.0 646.9 Td (Energy, year \(monthly sum\)) Tj ET
+BT /F1 9 Tf 203.0 646.9 Td (sum over 12 months) Tj ET
+BT /F1 9 Tf 418.0 646.9 Td (13,534 kWh) Tj ET
+0.4 w 50.0 641.9 m 545.0 641.9 l S
+BT /F2 11 Tf 50.0 615.1 Td (B. Collector area) Tj ET
+BT /F2 9 Tf 50.0 599.9 Td (Table 2: Collector sizing) Tj ET
+0.8 w 50.0 597.9 m 545.0 597.9 l S
+BT /F2 9 Tf 53.0 587.1 Td (Item) Tj ET
+BT /F2 9 Tf 203.0 587.1 Td (Formula) Tj ET
+BT /F2 9 Tf 418.0 587.1 Td (Result) Tj ET
+0.4 w 50.0 582.2 m 545.0 582.2 l S
+BT /F1 9 Tf 53.0 571.4 Td (Required area) Tj ET
+BT /F1 9 Tf 203.0 571.4 Td (0.65 x Q / \(4.2 x 0.45\)) Tj ET
+BT /F1 9 Tf 418.0 571.4 Td (15.6 m2) Tj ET
+0.4 w 50.0 566.5 m 545.0 566.5 l S
+BT /F1 9 Tf 53.0 555.7 Td (Selected) Tj ET
+BT /F1 9 Tf 203.0 555.7 Td (8 x 2.0) Tj ET
+BT /F1 9 Tf 418.0 555.7 Td (16 m2) Tj ET
+0.4 w 50.0 550.8 m 545.0 550.8 l S
+BT /F1 9 Tf 53.0 540.0 Td (December solar fraction) Tj ET
+BT /F1 9 Tf 203.0 540.0 Td (A x H x eta / Q) Tj ET
+BT /F1 9 Tf 418.0 540.0 Td (67%) Tj ET
+0.4 w 50.0 535.1 m 545.0 535.1 l S
+BT /F1 9 Tf 53.0 524.3 Td (Yearly solar fraction) Tj ET
+BT /F1 9 Tf 203.0 524.3 Td (monthly sum) Tj ET
+BT /F1 9 Tf 418.0 524.3 Td (81%) Tj ET
+0.4 w 50.0 519.4 m 545.0 519.4 l S
+BT /F2 11 Tf 50.0 492.6 Td (C. Hydraulics) Tj ET
+BT /F2 9 Tf 50.0 477.4 Td (Table 3: Pipe and pump) Tj ET
+0.8 w 50.0 475.4 m 545.0 475.4 l S
+BT /F2 9 Tf 53.0 464.6 Td (Item) Tj ET
+BT /F2 9 Tf 203.0 464.6 Td (Formula) Tj ET
+BT /F2 9 Tf 418.0 464.6 Td (Result) Tj ET
+0.4 w 50.0 459.7 m 545.0 459.7 l S
+BT /F1 9 Tf 53.0 448.9 Td (Flow) Tj ET
+BT /F1 9 Tf 203.0 448.9 Td (0.02 x 16) Tj ET
+BT /F1 9 Tf 418.0 448.9 Td (0.32 kg/s) Tj ET
+0.4 w 50.0 444.0 m 545.0 444.0 l S
+BT /F1 9 Tf 53.0 433.2 Td (Velocity \(25 mm ID\)) Tj ET
+BT /F1 9 Tf 203.0 433.2 Td (Q / A) Tj ET
+BT /F1 9 Tf 418.0 433.2 Td (0.66 m/s) Tj ET
+0.4 w 50.0 428.3 m 545.0 428.3 l S
+BT /F1 9 Tf 53.0 417.5 Td (Reynolds number) Tj ET
+BT /F1 9 Tf 203.0 417.5 Td (v d / nu) Tj ET
+BT /F1 9 Tf 418.0 417.5 Td (29,775) Tj ET
+0.4 w 50.0 412.6 m 545.0 412.6 l S
+BT /F1 9 Tf 53.0 401.8 Td (Friction factor) Tj ET
+BT /F1 9 Tf 203.0 401.8 Td (0.316 / Re^0.25) Tj ET
+BT /F1 9 Tf 418.0 401.8 Td (0.0241) Tj ET
+0.4 w 50.0 396.9 m 545.0 396.9 l S
+BT /F1 9 Tf 53.0 386.1 Td (Friction head, 60 m) Tj ET
+BT /F1 9 Tf 203.0 386.1 Td (f L/d v2/2g) Tj ET
+BT /F1 9 Tf 418.0 386.1 Td (1.28 m) Tj ET
+0.4 w 50.0 381.2 m 545.0 381.2 l S
+BT /F1 9 Tf 53.0 370.4 Td (Pump head with 20% margin) Tj ET
+BT /F1 9 Tf 203.0 370.4 Td (sum x 1.2) Tj ET
+BT /F1 9 Tf 418.0 370.4 Td (3.5 m) Tj ET
+0.4 w 50.0 365.5 m 545.0 365.5 l S
+BT /F1 9 Tf 53.0 354.7 Td (Pump electrical power) Tj ET
+BT /F1 9 Tf 203.0 354.7 Td (rho g Q H / 0.30) Tj ET
+BT /F1 9 Tf 418.0 354.7 Td (37 W) Tj ET
+0.4 w 50.0 349.8 m 545.0 349.8 l S
+BT /F2 11 Tf 50.0 323.0 Td (D. Stagnation and night cooling) Tj ET
+BT /F2 9 Tf 50.0 307.8 Td (Table 4: Safety checks) Tj ET
+0.8 w 50.0 305.8 m 545.0 305.8 l S
+BT /F2 9 Tf 53.0 295.0 Td (Item) Tj ET
+BT /F2 9 Tf 203.0 295.0 Td (Formula) Tj ET
+BT /F2 9 Tf 418.0 295.0 Td (Result) Tj ET
+0.4 w 50.0 290.1 m 545.0 290.1 l S
+BT /F1 9 Tf 53.0 279.3 Td (Stagnation temperature) Tj ET
+BT /F1 9 Tf 203.0 279.3 Td (eta0 G = a1 dT + a2 dT2, 35 deg C ambient) Tj ET
+BT /F1 9 Tf 418.0 279.3 Td (172 deg C) Tj ET
+0.4 w 50.0 274.4 m 545.0 274.4 l S
+BT /F1 9 Tf 53.0 263.6 Td (Night loss, tank 85 deg C) Tj ET
+BT /F1 9 Tf 203.0 263.6 Td (a1 dT + a2 dT2, dT = 63 K) Tj ET
+BT /F1 9 Tf 418.0 263.6 Td (293 W/m2) Tj ET
+0.4 w 50.0 258.7 m 545.0 258.7 l S
+BT /F1 9 Tf 53.0 247.9 Td (Night cooling time 85 to 60 deg C) Tj ET
+BT /F1 9 Tf 203.0 247.9 Td (Q tank / array loss) Tj ET
+BT /F1 9 Tf 418.0 247.9 Td (6.2 h) Tj ET
+0.4 w 50.0 243.0 m 545.0 243.0 l S
+BT /F1 8.5 Tf 50.0 225.6 Td (All values are invented for this synthetic test client.) Tj ET
+BT /F1 8 Tf 50 30 Td (Calculation sheet - synthetic test document) Tj ET
+BT /F1 8 Tf 495 30 Td (Page 1 of 1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> /XObject << >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000314 00000 n 
+0000005200 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5351
+%%EOF

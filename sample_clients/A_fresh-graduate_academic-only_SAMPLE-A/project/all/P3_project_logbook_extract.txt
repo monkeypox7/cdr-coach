@@ -1,0 +1,13 @@
+PROJECT LOGBOOK EXTRACT - rice husk briquette press (synthetic test document)
+Kept by the team, entries by Test Client Alpha for design work
+
+Week 2  (15 Oct 2021): proposal approved. Targets fixed: 25 kg/h, density >= 700 kg/m3, cost <= 1,400 CU.
+Week 6  (12 Nov 2021): screw and drive calculations finished. Motor 3.7 kW and gearbox 25:1 chosen. Drawings 1 to 6 started.
+Week 12 (24 Dec 2021): design review with supervisor. Axial load on bearing questioned. Bearing recalculated: 32308 chosen.
+Week 16 (21 Jan 2022): orders placed: motor, gearbox, bearings 32308, band heaters. Total ordered 842 CU.
+Week 20 (18 Feb 2022): screw turned and milled in workshop. Checked against drawing 3: all diameters within H7/k6.
+Week 24 (18 Mar 2022): frame welded and assembled. Guard fitted over the coupling.
+Week 28 (15 Apr 2022): runs 1 and 2: briquettes crumble. Husk moisture 14 percent, die 28 deg C.
+Week 29 (22 Apr 2022): husk dried to 10 percent, heaters fitted. Run 5: density 778 kg/m3.
+Week 32 (13 May 2022): runs 6 to 10 done. Final cost 1,310 CU. Report drafted.
+Week 33 (27 May 2022): final presentation and viva.

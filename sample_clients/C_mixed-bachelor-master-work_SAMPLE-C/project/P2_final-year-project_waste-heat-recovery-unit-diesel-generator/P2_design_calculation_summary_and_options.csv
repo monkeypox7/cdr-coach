@@ -1,0 +1,26 @@
+item,value,unit,note
+exhaust_flow,0.60,kg/s,full load
+gas_inlet_temperature,480,deg C,
+gas_exit_temperature_final,180,deg C,acid dew point 150 deg C plus 30 K
+heat_recovered_final,199.8,kW,m cp dT
+heat_recovered_first_concept,259.7,kW,exit 90 deg C (rejected)
+water_flow,1.59,kg/s,60 to 90 deg C
+LMTD_final,229.1,K,counter-flow
+required_area_final,20.4,m2,U 45 W/m2K F 0.95
+required_area_first_concept,43.3,m2,
+installed_area_final,21.6,m2,22 rows inline 5 mm
+pressure_drop_first_design,3.90,kPa,staggered 3 mm
+pressure_drop_final,2.42,kPa,inline 5 mm
+capital_cost,51000,SC,
+net_saving_per_year,22301,SC,
+payback,2.3,years,
+
+layout,fin_pitch_mm,rows,area_m2,max_gas_speed_m_s,zeta_per_row,dp_kPa
+staggered,3,14,22.1,23.6,1.59,3.90
+staggered,4,18,21.7,22.3,1.35,3.80
+staggered,5,22,21.6,21.6,1.15,3.71
+staggered,6,26,21.7,21.1,0.98,3.59
+inline,3,14,22.1,23.6,0.97,2.48
+inline,4,18,21.7,22.3,0.82,2.41
+inline,5,22,21.6,21.6,0.72,2.42
+inline,6,26,21.7,21.1,0.63,2.40

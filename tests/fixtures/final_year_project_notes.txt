@@ -1,0 +1,4 @@
+Final-year project notes by Test Client One (fake, for tests)
+Title: Design and Analysis of a Shell-and-Tube Heat Exchanger for a Dairy Plant
+My part: I selected the tube layout, did the heat duty and pressure drop calculations by hand, and built the model in the simulation tool.
+Supervisor: Dr. Sample Supervisor. Duration: 8 months in the last year.

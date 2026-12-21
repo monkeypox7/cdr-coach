@@ -1,0 +1,25 @@
+.venv/
+.env
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+progress/
+
+# never published: client files, keys, backups, real-client benchmark, third-party EA documents, tool folders, logs
+.streamlit/secrets.toml
+*.db
+*.db-wal
+*.db-shm
+_benchmark/
+_archive/
+.playwright-mcp/
+.impeccable/
+requirements and details/
+streamlit-*.log
+*.code-workspace
+*.png.tmp
+# internal handoff and audit notes (they name people and real-client work)
+docs/CODEX_HANDOFF_CE_V2_1.md
+docs/CLAUDE-CODE-HANDOFF-2026-12-17.md
+docs/audit-2026-12-17/

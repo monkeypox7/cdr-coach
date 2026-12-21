@@ -1,0 +1,18 @@
+[server]
+headless = true
+port = 8501
+runOnSave = true
+enableStaticServing = true
+maxUploadSize = 5000  # MB per file: no real limit at upload; big files are checked and compressed when they go to the model
+fileWatcherType = "auto"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#1F4E79"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5F9"
+textColor = "#1B2430"
+font = "sans serif"

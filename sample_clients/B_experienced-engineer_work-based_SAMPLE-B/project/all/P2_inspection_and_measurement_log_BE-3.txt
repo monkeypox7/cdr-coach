@@ -1,0 +1,29 @@
+INSPECTION AND MEASUREMENT LOG - bucket elevator BE-3 head shaft (synthetic test document, invented data)
+Customer: Greenfield Agro-Fertilizers Pvt. Ltd. Inspected by: Test Client Bravo with Aisha Spannerton (fitter).
+
+Date          Item                                         Result
+12 Feb 2018   Shaft recovered from the plant, tagged BE-3-HS-1.   Run time about 4.5 years (about 48 million revolutions)
+13 Feb 2018   Fracture location                            inner end of keyway, drive-side sprocket seat
+13 Feb 2018   Fracture surface                             single origin at keyway corner, beach marks, final zone about 13 percent
+14 Feb 2018   Keyway width / depth                         28.0 mm / 10.0 mm (key 28 x 16)
+14 Feb 2018   Keyway corner radius (radius gauge)          0.5 mm (drawing: break sharp edges)
+14 Feb 2018   Shaft diameter at seat                       99.97 mm (nominal 100)
+15 Feb 2018   Hardness, Leeb tester, 6 points along shaft  168, 170, 171, 173, 175, 176 HB
+15 Feb 2018   Visual, section at origin                    no inclusions, no corrosion pits, no fretting at the hub
+19 Feb 2018   Bearing housing coaxiality (taut wire)       0.08 mm over 1.6 m (limit 0.20 mm)
+19 Feb 2018   Bearing housing level (precision level)      0.06 mm per m (limit 0.10 mm per m)
+19 Feb 2018   Sprocket run-out, drive side / far side      0.30 mm / 0.27 mm (limit 0.50 mm)
+20 Feb 2018   Chain pitch wear                             1.1 percent (limit 2 percent)
+21 Feb 2018   Motor current, full feed                     26.3 A (rated 21.0 A), factor 1.25
+21 Feb 2018   Boot, product build-up                       about 0.4 m of compacted product above the tail sprocket
+
+CONCLUSION OF THE INSPECTION: misalignment ruled out; material normal; cause = fatigue at a sharp keyway corner under a 25 percent overload.
+
+NEW SHAFT MANUFACTURING AND FIT CHECKS
+26 Mar 2018   Bar 42CrMo4+QT, 125 mm, certificate checked    Rm and Rp0.2 above the values used (800 / 550 MPa)
+02 Apr 2018   Seat 110 mm k6, measured                       110.02 mm; bearing seats 100.03 mm (m6)
+02 Apr 2018   Keyway 28 P9 sled-runner, root radius 1.6 mm    checked with radius gauge and profile template
+04 Apr 2018   Sprockets re-bored 100 -> 110 H7               110.01 mm and 110.02 mm
+06 Apr 2018   Module pre-assembled and phased on trestle      tooth phase error below 1 mm
+11 Apr 2018   Shutdown, hours 0 to 36 (see report)            completed in 36 hours
+13 Apr 2018   Run test: current 22.9 A, vibration 2.1 mm/s RMS, bearing temperature 48 deg C   accepted
